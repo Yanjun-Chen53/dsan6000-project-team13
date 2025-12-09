@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.21">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Conclusion and Recommendations – DSAN 6000 Big Data Project</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea1d7ac60288e0f1efdbc993fd8432ae.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-e31584831b205ffbb2d98406f31c2a5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">DSAN 6000 Big Data Project</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./eda.html"> 
+<span class="menu-text">EDA</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./nlp.html"> 
+<span class="menu-text">NLP</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./ml.html"> 
+<span class="menu-text">ML</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./conclusion.html" aria-current="page"> 
+<span class="menu-text">Conclusion</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./feedback.html"> 
+<span class="menu-text">Peer Feedback</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#executive-summary" id="toc-executive-summary" class="nav-link active" data-scroll-target="#executive-summary">Executive Summary</a></li>
+  <li><a href="#answers-to-all-10-business-questions" id="toc-answers-to-all-10-business-questions" class="nav-link" data-scroll-target="#answers-to-all-10-business-questions">Answers to All 10 Business Questions</a>
+  <ul class="collapse">
+  <li><a href="#eda-questions" id="toc-eda-questions" class="nav-link" data-scroll-target="#eda-questions">EDA Questions</a></li>
+  <li><a href="#nlp-questions" id="toc-nlp-questions" class="nav-link" data-scroll-target="#nlp-questions">NLP Questions</a></li>
+  <li><a href="#ml-questions" id="toc-ml-questions" class="nav-link" data-scroll-target="#ml-questions">ML Questions</a></li>
+  </ul></li>
+  <li><a href="#major-findings" id="toc-major-findings" class="nav-link" data-scroll-target="#major-findings">Major Findings</a>
+  <ul class="collapse">
+  <li><a href="#key-insight-1-engagement-is-highly-uneven-and-driven-by-timing-subreddit-identity" id="toc-key-insight-1-engagement-is-highly-uneven-and-driven-by-timing-subreddit-identity" class="nav-link" data-scroll-target="#key-insight-1-engagement-is-highly-uneven-and-driven-by-timing-subreddit-identity"><strong>Key Insight 1: Engagement Is Highly Uneven and Driven by Timing &amp; Subreddit Identity</strong></a></li>
+  <li><a href="#key-insight-2-employment-subreddits-share-a-unified-emotional-and-thematic-structure" id="toc-key-insight-2-employment-subreddits-share-a-unified-emotional-and-thematic-structure" class="nav-link" data-scroll-target="#key-insight-2-employment-subreddits-share-a-unified-emotional-and-thematic-structure"><strong>Key Insight 2: Employment Subreddits Share a Unified Emotional and Thematic Structure</strong></a></li>
+  <li><a href="#key-insight-3-popularity-follows-a-two-stage-amplification-process" id="toc-key-insight-3-popularity-follows-a-two-stage-amplification-process" class="nav-link" data-scroll-target="#key-insight-3-popularity-follows-a-two-stage-amplification-process"><strong>Key Insight 3: Popularity follows a two-stage amplification process</strong></a></li>
+  </ul></li>
+  <li><a href="#addressing-the-high-level-problem" id="toc-addressing-the-high-level-problem" class="nav-link" data-scroll-target="#addressing-the-high-level-problem">Addressing the High-Level Problem</a></li>
+  <li><a href="#business-recommendations" id="toc-business-recommendations" class="nav-link" data-scroll-target="#business-recommendations">Business Recommendations</a>
+  <ul class="collapse">
+  <li><a href="#recommendation-1-optimize-content-for-peak-posting-windows" id="toc-recommendation-1-optimize-content-for-peak-posting-windows" class="nav-link" data-scroll-target="#recommendation-1-optimize-content-for-peak-posting-windows"><strong>Recommendation 1: Optimize Content for Peak Posting Windows</strong></a></li>
+  <li><a href="#recommendation-2-use-reddit-sentiment-as-an-early-indicator-of-job-seeker-stress" id="toc-recommendation-2-use-reddit-sentiment-as-an-early-indicator-of-job-seeker-stress" class="nav-link" data-scroll-target="#recommendation-2-use-reddit-sentiment-as-an-early-indicator-of-job-seeker-stress"><strong>Recommendation 2: Use Reddit Sentiment as an Early Indicator of Job-Seeker Stress</strong></a></li>
+  <li><a href="#recommendation-3-combine-early-engagement-signals-with-topic-clusters-for-better-post-ranking" id="toc-recommendation-3-combine-early-engagement-signals-with-topic-clusters-for-better-post-ranking" class="nav-link" data-scroll-target="#recommendation-3-combine-early-engagement-signals-with-topic-clusters-for-better-post-ranking"><strong>Recommendation 3: Combine early-engagement signals with topic clusters for better post ranking</strong></a></li>
+  </ul></li>
+  <li><a href="#limitations-and-future-work" id="toc-limitations-and-future-work" class="nav-link" data-scroll-target="#limitations-and-future-work">Limitations and Future Work</a>
+  <ul class="collapse">
+  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
+  <li><a href="#future-work" id="toc-future-work" class="nav-link" data-scroll-target="#future-work">Future Work</a></li>
+  </ul></li>
+  <li><a href="#technical-achievements" id="toc-technical-achievements" class="nav-link" data-scroll-target="#technical-achievements">Technical Achievements</a>
+  <ul class="collapse">
+  <li><a href="#big-data-processing" id="toc-big-data-processing" class="nav-link" data-scroll-target="#big-data-processing">Big Data Processing</a></li>
+  <li><a href="#analytical-breadth" id="toc-analytical-breadth" class="nav-link" data-scroll-target="#analytical-breadth">Analytical Breadth</a></li>
+  </ul></li>
+  <li><a href="#lessons-learned" id="toc-lessons-learned" class="nav-link" data-scroll-target="#lessons-learned">Lessons Learned</a>
+  <ul class="collapse">
+  <li><a href="#technical-lessons" id="toc-technical-lessons" class="nav-link" data-scroll-target="#technical-lessons">Technical Lessons</a></li>
+  <li><a href="#domain-lessons" id="toc-domain-lessons" class="nav-link" data-scroll-target="#domain-lessons">Domain Lessons</a></li>
+  </ul></li>
+  <li><a href="#final-thoughts" id="toc-final-thoughts" class="nav-link" data-scroll-target="#final-thoughts">Final Thoughts</a></li>
+  <li><a href="#acknowledgments" id="toc-acknowledgments" class="nav-link" data-scroll-target="#acknowledgments">Acknowledgments</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Conclusion and Recommendations</h1>
+<p class="subtitle lead">Final Analysis and Business Impact</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Milestone 4 Deliverable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This page is populated during <strong>Milestone 4 (Week 8)</strong> - Final Submission.</p>
+</div>
+</div>
+<section id="executive-summary" class="level2">
+<h2 class="anchored" data-anchor-id="executive-summary">Executive Summary</h2>
+<p>This project studies five employment-related Reddit subreddits, systematically analyzing the structure and dynamics of online career communities from five dimensions: temporal trends, user behavior, text topics, emotional expression, and interaction mechanisms. By processing large-scale data using Spark and combining NLP and machine learning methods, this research reveals how these communities collectively reflect the pressures and emotional changes faced by modern job seekers in an uncertain labor market.</p>
+<p><strong>Key findings include:</strong></p>
+<ul>
+<li><strong>Community activity reflects the cyclical pressures of the labor market.</strong> The number of posts and comments peaked in mid-2023 and subsequently declined, exhibiting rhythmic characteristics consistent with job-seeking seasons and fluctuations in economic sentiment.</li>
+<li><strong>User behavior shows significant temporal patterns.</strong> Weekday midday (12-1 PM EST) is the most active period for interaction, indicating that users often seek information, vent stress, or find support during work breaks.</li>
+<li><strong>Interactions exhibit an extreme long-tail distribution.</strong> The vast majority of posts receive little attention, while a small number of posts receive disproportionately high interaction, forming a typical “winner-take-all” dynamic.</li>
+<li><strong>Content structure varies depending on the community’s purpose.</strong> Help-oriented communities (e.g., r/careerguidance, r/resumes) have a large volume of text but low interaction; complaint-oriented communities (e.g., r/antiwork, r/recruitinghell) have fewer posts but extremely high interaction, presenting a stark contrast.</li>
+<li><strong>NLP analysis reveals significant consistent themes and emotional structures.</strong> Employment-related Reddit communities exhibit a unified thematic pattern—job search challenges and workplace stress are the absolute dominant themes, and all subreddits collectively reflect widespread concerns about interviews, rejections, recruitment processes, and burnout.</li>
+<li><strong>Emotional patterns also highly consistently track labor market pressure:</strong> when the external economic environment is tense, the overall community sentiment is more negative; when the employment environment improves, positive emotions slowly recover. Certain communities (e.g., r/antiwork) can also serve as early “warning signals” for job seekers’ frustrations.</li>
+<li><strong>Machine learning results show that interaction is predictable but strongly influenced by early feedback.</strong> Text features can moderately distinguish between high-interaction and low-interaction posts, while the quality of interaction in the first hour is a key factor in determining final popularity.</li>
+</ul>
+<p>Overall, this project demonstrates that online employment communities are not only platforms for information exchange and emotional expression, but also important windows into observing changes in job seekers’ psychology, fluctuations in labor market sentiment, and the dynamics of career-related discussions.</p>
+</section>
+<section id="answers-to-all-10-business-questions" class="level2">
+<h2 class="anchored" data-anchor-id="answers-to-all-10-business-questions">Answers to All 10 Business Questions</h2>
+<section id="eda-questions" class="level3">
+<h3 class="anchored" data-anchor-id="eda-questions">EDA Questions</h3>
+<ol type="1">
+<li><strong>[Question 1]: How does posting activity vary across time in these career-focused subreddits?</strong></li>
+</ol>
+<div id="a09ea384" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display" data-execution_count="1">
+<div>
+<figure class="figure">
+<p><img src="conclusion_files/figure-html/cell-2-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Posting activity peaked in August 2023 and declined steadily through mid-2024; comments dropped from ~40k/day to ~10–15k/day, suggesting reduced economic anxiety, user migration, or community fatigue.</p>
+<ol start="2" type="1">
+<li><strong>[Question 2]:When do users post and comment? What hours and days see the highest activity?</strong></li>
+</ol>
+<div id="ad47c2e8" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-display" data-execution_count="2">
+<div>
+<figure class="figure">
+<p><img src="conclusion_files/figure-html/cell-3-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Peak engagement occurs at 17:00 UTC (12–1 PM EST) on weekdays, especially Wednesday and Thursday, indicating that users browse during work breaks; weekend activity is significantly lower.</p>
+<ol start="3" type="1">
+<li><strong>[Question 3]: When do users post and comment? What hours and days see the highest activity?</strong></li>
+</ol>
+<div id="1606a8ef" class="cell" data-execution_count="3">
+<div class="cell-output cell-output-display" data-execution_count="3">
+<div>
+<figure class="figure">
+<p><img src="conclusion_files/figure-html/cell-4-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Both submissions and comments follow an extreme long-tail distribution: 50% receive ≤1 upvote while the top 1% receive 100×–1,000× more engagement, confirming winner-takes-all dynamics where visibility and early engagement dominate.</p>
+<ol start="4" type="1">
+<li><strong>[Question 4]: How do the five subreddits differ in terms of activity, engagement patterns, and community characteristics?</strong></li>
+</ol>
+<div id="b400b730" class="cell" data-execution_count="4">
+<div class="cell-output cell-output-display" data-execution_count="4">
+<div>
+<figure class="figure">
+<p><img src="conclusion_files/figure-html/cell-5-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The five subreddits show distinct structural behaviors: help-seeking communities (careerguidance, jobs, resumes) have high volume but low engagement, while venting communities (antiwork, recruitinghell) produce fewer posts but far higher engagement and stronger discussion culture.</p>
+</section>
+<section id="nlp-questions" class="level3">
+<h3 class="anchored" data-anchor-id="nlp-questions">NLP Questions</h3>
+<ol start="5" type="1">
+<li><strong>[Question 5]: What are the dominant discussion topics across subreddits?</strong></li>
+</ol>
+<p>LDA topic modeling shows a highly unified thematic structure across all five employment-related subreddits.<br>
+A single topic overwhelmingly dominates:</p>
+<ul>
+<li><strong>Topic 2 — Job Search Challenges (70–90% proportion)</strong><br>
+This topic includes interviews, rejections, recruiters, hiring processes, and job-search stress.</li>
+</ul>
+<p>A smaller secondary theme appears in all subreddits:</p>
+<ul>
+<li><strong>Topic 1 — Workplace Frustration &amp; Personal Experiences</strong><br>
+Including burnout, toxic environments, low pay, and dissatisfaction.</li>
+</ul>
+<p>Overall, conversations across these communities converge on the same core issue:<br>
+<strong>employment uncertainty and pressure during the job-search process.</strong></p>
+<section id="topic-distribution-across-subreddits" class="level4">
+<h4 class="anchored" data-anchor-id="topic-distribution-across-subreddits"><strong>Topic Distribution Across Subreddits</strong></h4>
+<p><img src="img/q5.png" class="img-fluid"></p>
+<ol start="6" type="1">
+<li><strong>[Question 6]: How does sentiment vary across subreddits and time?</strong></li>
+</ol>
+<p>Sentiment analysis (VADER) reveals clear emotional differences:</p>
+<ul>
+<li><strong>Positive communities:</strong> r/careerguidance, r/resumes<br>
+</li>
+<li><strong>Neutral / variable:</strong> r/jobs<br>
+</li>
+<li><strong>Negative &amp; volatile:</strong> r/recruitinghell, r/antiwork</li>
+</ul>
+<p>Monthly sentiment exhibits large swings, reflecting community purpose and real-world labor-market stress.<br>
+Despite fluctuations, constructive career-focused communities remain consistently more positive.</p>
+</section>
+<section id="monthly-sentiment-heatmap" class="level4">
+<h4 class="anchored" data-anchor-id="monthly-sentiment-heatmap"><strong>Monthly Sentiment Heatmap</strong></h4>
+<p><img src="img/sentiment_heatmap.png" class="img-fluid"></p>
+<ol start="7" type="1">
+<li><strong>[Question 7]: Does sentiment influence engagement (score or comments)?</strong></li>
+</ol>
+<p>Correlation analysis shows that sentiment has <strong>weak but directionally consistent</strong> relationships with engagement:</p>
+<ul>
+<li><strong>Negative sentiment → slightly lower engagement</strong>
+<ul>
+<li>r/antiwork<br>
+</li>
+<li>r/jobs</li>
+</ul></li>
+<li><strong>Positive sentiment → slightly higher engagement</strong>
+<ul>
+<li>r/careerguidance<br>
+</li>
+<li>r/resumes<br>
+</li>
+<li>r/recruitinghell</li>
+</ul></li>
+</ul>
+<p>This indicates that different communities reward different emotional tones depending on their norms and purpose.<br>
+However, overall interaction levels are <strong>not strongly driven</strong> by sentiment alone.</p>
+</section>
+</section>
+<section id="ml-questions" class="level3">
+<h3 class="anchored" data-anchor-id="ml-questions">ML Questions</h3>
+<ol type="1">
+<li><strong>[Question 8]: Can we predict high engagement posts?</strong></li>
+</ol>
+<p>Yes — moderately. Our Logistic Regression model achieves an AUC of 0.665, meaning it can distinguish high-engagement posts better than random guessing. <img src="img/ml_q1.png" class="img-fluid"></p>
+<ul>
+<li>Logistic Regression provides the most balanced performance, achieving the highest AUC (0.665), meaning it distinguishes high- vs.&nbsp;low-engagement posts more reliably.</li>
+<li>Random Forest achieves higher Accuracy and F1 Score, but its lower AUC indicates a bias toward predicting the majority class (low-engagement posts).</li>
+<li>Text-based features (TF-IDF) carry most of the predictive signal, while metadata such as posting hour and text length contribute smaller but still useful information.</li>
+<li>Overall, high-engagement prediction is moderately successful, with Logistic Regression selected as the final model for its better generalization and balanced performance.</li>
+</ul>
+<ol start="2" type="1">
+<li><strong>[Question 9]: Can early engagement predict final popularity?</strong>:</li>
+</ol>
+<p>Yes — very strongly. Here we used a regression approach and trained both Linear Regression and Gradient Boosted Trees using first-hour engagement features, including:</p>
+<ul>
+<li>early comment count</li>
+<li>total comment score</li>
+<li>average comment score within the first hour.</li>
+</ul>
+<p>Our Gradient Boosted Trees model explains almost 50% of variance (R² = 0.4952) in final popularity using early engagement metrics.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>RMSE</th>
+<th>MAE</th>
+<th>R²</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Linear Regression</td>
+<td>1.8026</td>
+<td>1.2881</td>
+<td>0.3154</td>
+</tr>
+<tr class="even">
+<td>Gradient Boosted Trees</td>
+<td><strong>1.5478</strong></td>
+<td><strong>0.8228</strong></td>
+<td><strong>0.4952</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Feature Importance (Gradient Boosted Trees)</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Rank</th>
+<th>Feature</th>
+<th>Importance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><code>early_comment_score_avg_1h</code></td>
+<td>0.4241</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><code>title_len</code></td>
+<td>0.1765</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><code>selftext_len</code></td>
+<td>0.1385</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><code>early_comment_score_sum_1h</code></td>
+<td>0.1282</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><code>early_comment_count_1h</code></td>
+<td>0.1052</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><code>is_self_flag</code></td>
+<td>0.0275</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Quality of early comments (average score in the first hour) is the most important predictor</li>
+<li>Total and count of early comments still matter, but less than average score.</li>
+<li>Post title/body length plays a smaller supporting role.</li>
+<li>First-hour engagement acts as a critical window for predicting long-term popularity.</li>
+</ul>
+<p>Feature importance reveals a clear insight:The average score of early comments is the most powerful predictor, more important than the number of comments. This suggests that quality of early discussion matters more than quantity.</p>
+<ol start="3" type="1">
+<li><strong>[Question 10]: Can we group posts into natural clusters?</strong></li>
+</ol>
+<p><img src="img/q10.png" class="img-fluid"></p>
+<ul>
+<li>A single large, dense cluster dominates the space (Cluster 0), indicating that most job-related posts share similar language patterns.</li>
+<li>Only a few small, scattered outlier clusters appear, but they are not semantically coherent enough to represent distinct themes.</li>
+<li>The PCA visualization confirms this structure: even after dimensionality reduction, the clusters do not separate into meaningful topic groups, suggesting high textual homogeneity across posts.</li>
+</ul>
+</section>
+</section>
+<section id="major-findings" class="level2">
+<h2 class="anchored" data-anchor-id="major-findings">Major Findings</h2>
+<section id="key-insight-1-engagement-is-highly-uneven-and-driven-by-timing-subreddit-identity" class="level3">
+<h3 class="anchored" data-anchor-id="key-insight-1-engagement-is-highly-uneven-and-driven-by-timing-subreddit-identity"><strong>Key Insight 1: Engagement Is Highly Uneven and Driven by Timing &amp; Subreddit Identity</strong></h3>
+<p>Across all five subreddits, engagement exhibits strong temporal patterns and extreme inequality. Activity peaks during weekday lunch hours in U.S. time zones, and a small fraction of posts (top 1%) receives disproportionately high engagement. Subreddits differ structurally: help-seeking communities show broad participation but low average scores, while venting communities generate intense discussion and high comment-to-post ratios.</p>
+<p><strong>Business Impact:</strong></p>
+<p>Understanding when and where engagement concentrates allows platforms or moderators to surface valuable but low-visibility content, optimize posting recommendations, and design interventions tailored to community type—support communities need visibility boosting, while discussion-driven communities may require moderation load balancing.</p>
+</section>
+<section id="key-insight-2-employment-subreddits-share-a-unified-emotional-and-thematic-structure" class="level3">
+<h3 class="anchored" data-anchor-id="key-insight-2-employment-subreddits-share-a-unified-emotional-and-thematic-structure"><strong>Key Insight 2: Employment Subreddits Share a Unified Emotional and Thematic Structure</strong></h3>
+<p>Our NLP analysis demonstrates that employment-related subreddits—despite serving different purposes—exhibit a remarkably consistent thematic and emotional pattern.</p>
+<p><strong>What we found:</strong></p>
+<ul>
+<li><strong>A single dominant topic (70–90%)</strong> appears across all five communities, centered on job-search challenges, recruiter interactions, interview stress, and employment uncertainty.</li>
+<li>A smaller but persistent secondary topic captures <strong>workplace frustration</strong>, including burnout, toxic work environments, and dissatisfaction with employers.</li>
+<li><strong>Sentiment patterns reinforce this structure</strong>: support-oriented subreddits maintain stable positive sentiment, while venting communities show strong negativity and volatility.</li>
+<li><strong>Month-to-month sentiment shifts</strong> align with real-world job-market conditions and seasonal hiring cycles.</li>
+</ul>
+<p><strong>Why this matters:</strong><br>
+These findings show that Reddit functions as a real-time emotional and thematic barometer of job-seeker stress and labor-market pressure. Despite different subreddit missions, users consistently return to the same underlying concerns about employment challenges.</p>
+</section>
+<section id="key-insight-3-popularity-follows-a-two-stage-amplification-process" class="level3">
+<h3 class="anchored" data-anchor-id="key-insight-3-popularity-follows-a-two-stage-amplification-process"><strong>Key Insight 3: Popularity follows a two-stage amplification process</strong></h3>
+<p>Across all the mechine learning questions, we find that Reddit post popularity is driven by a two-stage mechanism:</p>
+<ul>
+<li>Stage 1 — Content Quality: TF-IDF features (Q8) determine the baseline engagement potential of a post.</li>
+<li>Stage 2 — Early Amplification: Early comment quality (Q9) amplifies or suppresses that baseline. Posts with higher first-hour comment scores gain disproportionately higher final popularity.</li>
+<li>Theme-Specific Patterns: Clustering (Q10) shows that certain themes — such as job-offer discussions or cybersecurity — generate clearer community responses and stronger amplification.</li>
+</ul>
+<p><strong>Business Impact:</strong> Understanding this mechanism helps platforms predict which posts are likely to trend, enables creators to optimize content and timing, and allows advertisers to target themes that naturally amplify engagement.</p>
+</section>
+</section>
+<section id="addressing-the-high-level-problem" class="level2">
+<h2 class="anchored" data-anchor-id="addressing-the-high-level-problem">Addressing the High-Level Problem</h2>
+<p><strong>Original Problem Statement:</strong></p>
+<p>How can we understand how online employment communities discuss career topics, express sentiment, and interact over time—and what insights can this reveal about workforce psychology and job market trends?</p>
+<p><strong>How Our Analysis Addresses It:</strong></p>
+<p>Through a systematic analysis of posting behavior, emotional patterns, thematic content, and interaction mechanisms across five employment-related subforums, a highly consistent overall picture emerges: these communities collectively reflect the true psychological state of the contemporary workforce amidst economic pressure, job search uncertainty, and workplace frustrations.</p>
+<ul>
+<li><p><strong>Time Dimension: Activity fluctuations reveal the cyclical nature of workforce sentiment</strong></p>
+<p>Posting and commenting activity peaked in mid-2023 and subsequently declined, suggesting that community sentiment fluctuates in sync with the macroeconomic employment environment. User engagement exhibits a strong workweek rhythm, with peaks concentrated during lunch breaks. This indicates that these communities function as an “outlet during work breaks,” serving the purpose of emotional release and instant communication.</p></li>
+<li><p><strong>Content Dimension: Highly unified thematic structure, with issues centered on job search pressure and workplace difficulties</strong></p>
+<p>LDA analysis shows that all subforums revolve around the same core theme: job search challenges and workplace frustrations. Despite different community focuses, the discussion structure is remarkably consistent, reflecting the universality of employment-related stress.</p>
+<p>Different subforums show variations in expression:</p>
+<ul>
+<li><strong>Help-seeking communities (careerguidance/resumes/jobs):</strong> High information density, low participation, and a more positive tone.</li>
+<li><strong>Vent-oriented communities (recruitinghell/antiwork):</strong> Fewer posts, high participation, and more negative and volatile emotions.</li>
+</ul>
+<p>This indicates that content nature and group culture influence interaction patterns and emotional tone.</p></li>
+<li><p><strong>Emotional Dimension: Emotional differences reflect community goals, norms, and real-world pressures</strong></p>
+<p>Overall sentiment fluctuates with changes in the real-world employment environment, but different communities exhibit distinct emotional “personalities”:</p>
+<ul>
+<li>Solution-oriented communities tend to be more positive.</li>
+<li>Communities focused on venting and complaining remain in a state of negative emotion.</li>
+</ul>
+<p>While emotions do influence participation, the effect is weak and varies depending on community culture. <strong>This suggests that emotions are not the primary driver of interaction; community norms are.</strong></p></li>
+<li><p><strong>Interaction Mechanisms: A few pieces of content garner the vast majority of attention, and early interaction is crucial</strong></p>
+<p>The interaction distribution exhibits a strong long-tail structure: most posts receive almost no interaction, while a very small number receive overwhelming attention. Machine learning models further reveal:</p>
+<ul>
+<li><strong>Text features primarily determine whether a post has the potential to receive high interaction.</strong></li>
+<li><strong>Early interaction (especially comment quality) determines whether a post ultimately becomes a “winner.”</strong></li>
+</ul>
+<p>This indicates that the formation of high participation is a two-stage process of “quality + timing,” not a random outcome.</p></li>
+<li><p><strong>Community Structure: Natural clustering reveals a meaningful ecosystem of professional topics</strong></p>
+<p>KMeans clustering identified real-world professional discussion groups, such as HR, cybersecurity, accounting, and job negotiation. This shows that although these subforums revolve around the same overarching theme, their internal interaction patterns have self-organized into distinct interest clusters.</p></li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Overall, online employment communities are not only platforms for information exchange, but also real-time barometers of labor market sentiment and pressures.</strong></p>
+</blockquote>
+</section>
+<section id="business-recommendations" class="level2">
+<h2 class="anchored" data-anchor-id="business-recommendations">Business Recommendations</h2>
+<section id="recommendation-1-optimize-content-for-peak-posting-windows" class="level3">
+<h3 class="anchored" data-anchor-id="recommendation-1-optimize-content-for-peak-posting-windows"><strong>Recommendation 1: Optimize Content for Peak Posting Windows</strong></h3>
+<p><strong>Based on:</strong> EDA findings from Business Questions 1 and 2</p>
+<p><strong>Action:</strong> Encourage users or moderators to post key content between 12:00–5:00 PM EST on weekdays, especially Wednesday and Thursday.</p>
+<p><strong>Expected Impact:</strong> Higher visibility and early engagement lead to increased upvotes and comments, improving user experience and the likelihood that important questions are answered quickly.</p>
+</section>
+<section id="recommendation-2-use-reddit-sentiment-as-an-early-indicator-of-job-seeker-stress" class="level3">
+<h3 class="anchored" data-anchor-id="recommendation-2-use-reddit-sentiment-as-an-early-indicator-of-job-seeker-stress"><strong>Recommendation 2: Use Reddit Sentiment as an Early Indicator of Job-Seeker Stress</strong></h3>
+<p><strong>Based on:</strong> NLP findings showing (1) a dominant theme of job-search anxiety across all subreddits and (2) clear monthly sentiment fluctuations that track labor-market conditions.</p>
+<p><strong>Action:</strong> Develop a lightweight monitoring system that tracks sentiment and topic trends in employment-related Reddit communities.</p>
+<p>Identify spikes in negative sentiment—particularly around interviews, recruiter communication, and application frustration—as early warning signals of rising job-seeker stress.</p>
+<p><strong>Expected Impact:</strong><br>
+Organizations gain a real-time, crowd-sourced indicator of candidate experience and labor-market pressure, enabling timely adjustments to hiring processes, communication strategies, and recruitment resource planning.</p>
+</section>
+<section id="recommendation-3-combine-early-engagement-signals-with-topic-clusters-for-better-post-ranking" class="level3">
+<h3 class="anchored" data-anchor-id="recommendation-3-combine-early-engagement-signals-with-topic-clusters-for-better-post-ranking"><strong>Recommendation 3: Combine early-engagement signals with topic clusters for better post ranking</strong></h3>
+<p><strong>Based on:</strong> Findings from ML Q2 (early engagement predicts final popularity) and ML Q3 (topic structure shapes engagement patterns).</p>
+<p><strong>Action:</strong> Build a ranking or early-detection system that combines:</p>
+<ul>
+<li>First-hour metrics (average comment score, total score, count)</li>
+<li>Topic cluster labels (e.g., cybersecurity, HR issues, job-offer decisions)</li>
+</ul>
+<p>This hybrid model enables smarter prioritization of posts likely to become popular.</p>
+<p><strong>Expected Impact:</strong></p>
+<ul>
+<li>More accurate identification of potential viral posts</li>
+<li>Better user experience by surfacing meaningful, high-quality content</li>
+<li>Improved moderation resource allocation toward clusters with higher frustration (e.g., HR/access issues)</li>
+</ul>
+</section>
+</section>
+<section id="limitations-and-future-work" class="level2">
+<h2 class="anchored" data-anchor-id="limitations-and-future-work">Limitations and Future Work</h2>
+<section id="limitations" class="level3">
+<h3 class="anchored" data-anchor-id="limitations">Limitations</h3>
+<ul>
+<li><p><strong>EDA limitations:</strong><br>
+Inability to handle causal relationships, susceptibility to outliers and time zone shifts, and difficulty in capturing user heterogeneity. Corresponding mitigation measures include more robust statistical methods, multi-granularity time perspectives, filtering noisy data, standardizing metrics, and supplementing with subsequent causal and model analyses.</p></li>
+<li><p><strong>Sentiment model limitations:</strong><br>
+VADER, as a rule-based model, struggles with sarcasm, informal slang, and context-heavy expressions common in Reddit discussions, which may lead to misclassification of emotional tone.</p></li>
+<li><p><strong>ML model limitations:</strong></p>
+<ul>
+<li>Limitation: Topic clusters rely on TF-IDF, which loses semantic nuance and creates imbalanced cluster sizes.</li>
+<li>Mitigation: Use contextual embedding models (e.g., Sentence-BERT) to capture richer meaning and generate more evenly separated topic clusters.</li>
+</ul></li>
+</ul>
+</section>
+<section id="future-work" class="level3">
+<h3 class="anchored" data-anchor-id="future-work">Future Work</h3>
+<ul>
+<li><p><strong>Data Expansion:</strong> Expand the time frame to include pre-pandemic, during-pandemic, and post-pandemic periods, establishing a comparative analysis of long-term career sentiment and macroeconomic indicators. Include more career-related subreddits (e.g., tech, finance, cybersecurity) to analyze differences in discussion patterns across different industries.</p></li>
+<li><p><strong>Adopt transformer-based sentiment and topic models:</strong> Using modern transformer architectures (e.g., RoBERTa for sentiment and BERTopic for topic modeling) would improve accuracy, capture nuanced emotional signals, and allow topics to evolve over time.</p></li>
+<li><p><strong>Explore temporal evolution of clusters:</strong> How certain topics (e.g., HR crises or job-offer negotiations) change over time. Integrate posting hour + weekday patterns across all questions to build a unified temporal prediction model. Evaluate whether posts transition between themes (e.g., early-career questions → job-offer questions).</p></li>
+</ul>
+</section>
+</section>
+<section id="technical-achievements" class="level2">
+<h2 class="anchored" data-anchor-id="technical-achievements">Technical Achievements</h2>
+<section id="big-data-processing" class="level3">
+<h3 class="anchored" data-anchor-id="big-data-processing">Big Data Processing</h3>
+<ul>
+<li>Processed 7 million rows of Reddit data</li>
+<li>Utilized Apache Spark cluster for distributed computing</li>
+<li>Achieved performance metrics: Successfully processed millions of Reddit posts and comments using distributed data pipelines, achieved stable large-scale topic and sentiment modeling across communities, and reached moderate but reliable predictive performance in classifying high-engagement posts (AUC ≈ 0.665) and forecasting long-term popularity (R² ≈ 0.50).</li>
+</ul>
+</section>
+<section id="analytical-breadth" class="level3">
+<h3 class="anchored" data-anchor-id="analytical-breadth">Analytical Breadth</h3>
+<section id="eda" class="level4">
+<h4 class="anchored" data-anchor-id="eda"><strong>EDA:</strong></h4>
+<ul>
+<li><p>Time-series analysis of posting and commenting behavior across 15 months</p></li>
+<li><p>Hour-of-day and day-of-week engagement pattern analysis</p></li>
+<li><p>Long-tail distribution analysis using percentile-based score comparison</p></li>
+<li><p>Subreddit-level structural comparison of activity and engagement</p></li>
+<li><p>Correlation analysis across engagement metrics (scores, comment volume, averages)</p></li>
+<li><p>Visualization of temporal trends, distributions, and community differences using Matplotlib and Seaborn</p></li>
+<li><p><strong>NLP:</strong></p>
+<ul>
+<li>Processed millions of text records using distributed PySpark NLP pipelines.</li>
+<li>Applied large-scale VADER sentiment scoring across multiple subreddits and months.</li>
+<li>Constructed LDA topic models capable of summarizing thematic patterns across fragmented and noisy Reddit data.</li>
+<li>Built aggregated monthly sentiment heatmaps and topic distributions for interpretable insights at scale.</li>
+</ul></li>
+<li><p><strong>ML:</strong> Developed a suite of supervised and unsupervised models to explain and predict Reddit post performance: Logistic Regression and Random Forest for high-engagement classification, Linear Regression and Gradient Boosted Trees for final-score regression, and KMeans clustering for topic discovery. Evaluated models with AUC, accuracy, F1, RMSE, MAE, and R², revealing how content features, early engagement, and latent themes jointly drive popularity.</p></li>
+</ul>
+</section>
+</section>
+</section>
+<section id="lessons-learned" class="level2">
+<h2 class="anchored" data-anchor-id="lessons-learned">Lessons Learned</h2>
+<section id="technical-lessons" class="level3">
+<h3 class="anchored" data-anchor-id="technical-lessons">Technical Lessons</h3>
+<ul>
+<li><p><strong>EDA reveals behavioral and temporal patterns at scale:</strong> Large-scale exploratory analysis showed that when dealing with high-volume, time-dependent, and highly skewed data, multi-granularity aggregation and robust visualization techniques are essential for uncovering true activity trends, user rhythms, and engagement dynamics beyond noise.</p></li>
+<li><p><strong>NLP reveals structural and emotional patterns at scale:</strong> Large-scale sentiment and topic modeling demonstrated that despite noisy social media text, consistent thematic and emotional structures emerge across communities, offering reliable insight into user concerns and labor-market stress.</p></li>
+<li><p><strong>ML pipeline connects multiple tasks into one coherent framework:</strong> Building shared Spark pipelines for feature engineering (TF-IDF text, metadata, early-engagement features) and then reusing them across classification, regression, and clustering showed how one scalable workflow can answer very different business questions, while also highlighting trade-offs between interpretability and accuracy (e.g., Logistic Regression vs.&nbsp;tree-based models).</p></li>
+</ul>
+</section>
+<section id="domain-lessons" class="level3">
+<h3 class="anchored" data-anchor-id="domain-lessons">Domain Lessons</h3>
+<ul>
+<li><strong>Insight about Reddit communities:</strong> Despite noisy and diverse user-generated content, posts naturally group into stable themes such as general job discussions, HR/access issues, early-career experiences, cybersecurity careers, and job-offer negotiations. This shows that Reddit communities organize around consistent real-world concerns.</li>
+<li><strong>Insight about social media analysis:</strong> Across classification models, textual features (TF-IDF representations) consistently outperform metadata such as posting hour or text length. High-quality, information-rich writing is the strongest determinant of whether a post receives high engagement.</li>
+<li><strong>Insight about specific domain:</strong> Regression analysis reveals that first-hour engagement—especially the average score of early comments—explains nearly 50% of the variance in final popularity. This highlights a “critical early window” where community response determines a post’s eventual visibility and reach.</li>
+</ul>
+</section>
+</section>
+<section id="final-thoughts" class="level2">
+<h2 class="anchored" data-anchor-id="final-thoughts">Final Thoughts</h2>
+<p>This project offered a comprehensive look into how online employment communities reflect the realities of today’s labor market—its uncertainty, its frustrations, and its search for guidance. By combining exploratory analysis, natural language processing, and machine learning, the study uncovered both the structural patterns that shape these communities and the human behaviors that drive them. The trends in activity, the emotional arcs across subreddits, the dominance of job-search and workplace-stress themes, and the strong influence of early engagement all point to a digital environment that mirrors offline labor market pressures. More importantly, the project highlighted how different communities serve different psychological and informational roles for their users. While there are clear limitations in data, modeling, and generalizability, the analytical journey deepened the understanding of how people navigate work-related challenges in online spaces. Ultimately, the project demonstrates that digital traces—when carefully examined—offer meaningful insight into broader workforce sentiment and career-related social dynamics.</p>
+<hr>
+</section>
+<section id="acknowledgments" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgments">Acknowledgments</h2>
+<ul>
+<li><strong>Team Members:</strong> Yanjun Chen, Jiahui Liu, Jiaqi Wei, Yiqin Zhou</li>
+<li><strong>Course:</strong> DSAN 6000 Big Data Analytics</li>
+<li><strong>Tools:</strong> Apache Spark, PySpark, Quarto</li>
+<li><strong>Data Source:</strong> Reddit via Pushshift archives</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>DSAN 6000 Big Data Analytics Project</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Made with <a href="https://quarto.org/">Quarto</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
